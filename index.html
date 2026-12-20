@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+<title>НОРД-ВЕЙЛ · Операция «Ворон»</title>
+<link rel="stylesheet" href="./styles.css" />
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/" } }
+</script>
+</head>
+<body>
+<canvas id="view"></canvas>
+
+<!-- ─────────── HUD ─────────── -->
+<div id="hud" class="hidden">
+  <div class="vignette"></div>
+  <div class="grain"></div>
+  <div id="damage"></div>
+  <div id="flash"></div>
+
+  <div id="compass"><div id="compassStrip"></div><div id="compassMarks"></div></div>
+
+  <div id="objPanel">
+    <div class="objHead"><span class="dot"></span><span id="objTitle">ЗАДАЧА</span></div>
+    <div id="objText">—</div>
+    <div id="evidenceRow"><span class="evLabel">УЛИКИ</span><span id="evCount">0/6</span></div>
+  </div>
+
+  <div id="squad"></div>
+
+  <div id="crosshair">
+    <span class="ch t"></span><span class="ch b"></span><span class="ch l"></span><span class="ch r"></span>
+    <span class="ch dot"></span>
+    <div id="hitmarker"></div>
+  </div>
+  <div id="interact" class="hidden"><kbd>E</kbd><span id="interactText">Взять</span></div>
+  <div id="alertBar"><span id="alertLabel">ОБНАРУЖЕН</span><div class="arrow" id="alertArrow">▲</div></div>
+
+  <div id="vitals">
+    <div class="stance" id="stance">СТОЯ</div>
+    <div class="hpWrap"><div class="hpBar" id="hpBar"></div><div class="hpGhost" id="hpGhost"></div></div>
+    <div class="hpNum"><span id="hpNum">100</span><small>ЗДОРОВЬЕ</small></div>
+  </div>
+
+  <div id="weaponPanel">
+    <div class="wname" id="wName">ВЕПРЬ-12</div>
+    <div class="wammo"><span id="wMag">30</span><span class="wsep">/</span><span id="wRes">120</span></div>
+    <div class="wmode" id="wMode">АВТО</div>
+    <div class="reloadTrack"><div class="reloadFill" id="reloadFill"></div></div>
+    <div id="wSlots"><span class="slot active" data-slot="0">1</span><span class="slot" data-slot="1">2</span><span class="slot" data-slot="2">G</span></div>
+  </div>
+
+  <div id="subtitles"></div>
+  <div id="radioTag" class="hidden">ЭФИР</div>
+  <div id="toast"></div>
+  <div id="killfeed"></div>
+  <div id="perf" class="hidden"></div>
+</div>
+
+<!-- ─────────── MAIN MENU ─────────── -->
+<div id="menu" class="screen">
+  <div class="menuBg"></div>
+  <div class="menuGrid"></div>
+  <div class="menuLeft">
+    <div class="brand">
+      <div class="brandKicker">2029 · РЕГИОН НОРД-ВЕЙЛ</div>
+      <h1>НОРД<span>·</span>ВЕЙЛ</h1>
+      <div class="brandSub">ОПЕРАЦИЯ «ВОРОН»</div>
+    </div>
+    <p class="tagline">
+      Ты — Алексей «Ворон» Волков, командир группы быстрого реагирования.<br />
+      Первая миссия в порту должна была быть простой. Тебя предали.<br />
+      Теперь у тебя шесть операций и один вопрос: кто отдаёт приказы.
+    </p>
+    <div class="menuActions">
+      <button id="btnNew" class="primary">НАЧАТЬ ОПЕРАЦИЮ</button>
+      <button id="btnSelect">ВЫБОР МИССИИ</button>
+      <button id="btnSettings">НАСТРОЙКИ</button>
+    </div>
+    <div class="controls">
+      <div><kbd>WASD</kbd> движение</div>
+      <div><kbd>SHIFT</kbd> бег</div>
+      <div><kbd>C</kbd> присесть</div>
+      <div><kbd>ЛКМ</kbd> огонь</div>
+      <div><kbd>ПКМ</kbd> прицел</div>
+      <div><kbd>R</kbd> перезарядка</div>
+      <div><kbd>G</kbd> граната</div>
+      <div><kbd>E</kbd> действие</div>
+      <div><kbd>1/2</kbd> оружие</div>
+      <div><kbd>ESC</kbd> пауза</div>
+    </div>
+    <div class="foot">Процедурная графика · Three.js · без внешних моделей и текстур</div>
+  </div>
+  <div class="menuRight">
+    <div id="missionList" class="missionList"></div>
+  </div>
+</div>
+
+<!-- ─────────── BRIEFING / MISSION SELECT ─────────── -->
+<div id="briefing" class="screen hidden">
+  <div class="briefBox">
+    <div class="briefTop"><span id="briefIndex">ОПЕРАЦИЯ 01</span><span id="briefDate">02:40 · НОРД-БЕЙ</span></div>
+    <h2 id="briefTitle">ТИХАЯ ГАВАНЬ</h2>
+    <div id="briefLoc">ПОРТ НОРД-БЕЙ · 21 ФЕВРАЛЯ 2029</div>
+    <p id="briefText"></p>
+    <div class="briefMeta">
+      <div><small>ЦЕЛЬ</small><span id="briefObj"></span></div>
+      <div><small>УСЛОВИЯ</small><span id="briefCond"></span></div>
+      <div><small>ОТРЯД</small><span id="briefSquad"></span></div>
+    </div>
+    <div class="briefActions">
+      <button id="btnDeploy" class="primary">НАЧАТЬ</button>
+      <button id="btnBackMenu">НАЗАД</button>
+    </div>
+  </div>
+</div>
+
+<!-- ─────────── PAUSE ─────────── -->
+<div id="pause" class="screen hidden">
+  <div class="pauseBox">
+    <h2>ПАУЗА</h2>
+    <div id="pauseObj"></div>
+    <div class="pauseActions">
+      <button id="btnResume" class="primary">ПРОДОЛЖИТЬ</button>
+      <button id="btnRestart">С НАЧАЛА МИССИИ</button>
+      <button id="btnQuit">В ГЛАВНОЕ МЕНЮ</button>
+    </div>
+    <div class="pauseHint">Esc — назад · F1 — производительность · F2 — пропустить ролик</div>
+  </div>
+</div>
+
+<!-- ─────────── DEATH ─────────── -->
+<div id="death" class="screen hidden">
+  <div class="deathBox">
+    <h2>ГРУППА ПОТЕРЯНА</h2>
+    <p id="deathText">Ворон, ты ещё слышишь меня? Ворон!</p>
+    <div class="pauseActions">
+      <button id="btnRetry" class="primary">С КОНТРОЛЬНОЙ ТОЧКИ</button>
+      <button id="btnDeathMenu">В МЕНЮ</button>
+    </div>
+  </div>
+</div>
+
+<!-- ─────────── MISSION COMPLETE ─────────── -->
+<div id="complete" class="screen hidden">
+  <div class="briefBox">
+    <div class="briefTop"><span id="compIndex">ОПЕРАЦИЯ</span><span id="compState">ВЫПОЛНЕНО</span></div>
+    <h2 id="compTitle">ТИХАЯ ГАВАНЬ</h2>
+    <div id="compStats" class="statsGrid"></div>
+    <p id="compNote"></p>
+    <div class="briefActions">
+      <button id="btnNextMission" class="primary">СЛЕДУЮЩАЯ ОПЕРАЦИЯ</button>
+      <button id="btnCompMenu">В МЕНЮ</button>
+    </div>
+  </div>
+</div>
+
+<!-- ─────────── SETTINGS ─────────── -->
+<div id="settings" class="screen hidden">
+  <div class="pauseBox wide">
+    <h2>НАСТРОЙКИ</h2>
+    <div class="settingsGrid">
+      <label>Чувствительность мыши <input type="range" id="optSens" min="20" max="300" value="100" /></label>
+      <label>Поле зрения <input type="range" id="optFov" min="65" max="100" value="78" /></label>
+      <label>Инверсия по Y <input type="checkbox" id="optInvert" /></label>
+      <label>Качество <select id="optQuality"><option value="high">Высокое</option><option value="med" selected>Среднее</option><option value="low">Низкое</option></select></label>
+      <label>Громкость <input type="range" id="optVol" min="0" max="100" value="70" /></label>
+      <label>Субтитры <input type="checkbox" id="optSubs" checked /></label>
+    </div>
+    <div class="briefActions"><button id="btnSettingsBack" class="primary">ГОТОВО</button></div>
+  </div>
+</div>
+
+<!-- ─────────── ENDING / CINEMATIC LETTERBOX ─────────── -->
+<div id="cinebar" class="hidden"><div class="bar top"></div><div class="bar bottom"></div></div>
+<div id="choice" class="screen hidden">
+  <div class="choiceBox">
+    <div class="choiceKicker">ФИНАЛ</div>
+    <h2>РЕШЕНИЕ</h2>
+    <p>Громов на коленях. За спиной — командование, которое его прикроет.<br />Оба пути ведут к последствиям. Правильного нет.</p>
+    <div class="choiceActions">
+      <button id="btnChoiceHand" class="choiceBtn"><b>ПЕРЕДАТЬ КОМАНДОВАНИЮ</b><small>Формально. По протоколу. Он уйдёт от суда.</small></button>
+      <button id="btnChoiceKill" class="choiceBtn danger"><b>РАЗОБРАТЬСЯ ЛИЧНО</b><small>Своими руками. Тебя объявят нарушителем.</small></button>
+    </div>
+  </div>
+</div>
+
+<div id="epilogue" class="screen hidden">
+  <div class="epiBox">
+    <h2 id="epiTitle">ЭПИЛОГ</h2>
+    <div id="epiBody"></div>
+    <div class="briefActions">
+      <button id="btnEpiMenu" class="primary">В ГЛАВНОЕ МЕНЮ</button>
+    </div>
+  </div>
+</div>
+
+<div id="loading" class="screen">
+  <div class="loadBox">
+    <div class="brand small"><h1>НОРД<span>·</span>ВЕЙЛ</h1></div>
+    <div class="loadBar"><div id="loadFill"></div></div>
+    <div id="loadText">ЗАГРУЗКА СЕКТОРА…</div>
+  </div>
+</div>
+
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

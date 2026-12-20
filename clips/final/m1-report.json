@@ -1,0 +1,201 @@
+{
+ "mission": 1,
+ "seconds": 30,
+ "mime": "video/webm;codecs=vp9",
+ "bytes": 825025,
+ "marks": [
+  {
+   "t": 2.5,
+   "file": "m1-2_5s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Проверить контейнерный ряд — площадка «С»",
+   "evidence": 0,
+   "health": 100,
+   "kills": 0,
+   "deaths": 0,
+   "pos": [
+    -1.2,
+    23.7
+   ],
+   "enemies": 6
+  },
+  {
+   "t": 6.8,
+   "file": "m1-6_8s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Проверить контейнерный ряд — площадка «С»",
+   "evidence": 0,
+   "health": 100,
+   "kills": 2,
+   "deaths": 0,
+   "pos": [
+    -2.3,
+    7.8
+   ],
+   "enemies": 4
+  },
+  {
+   "t": 11.1,
+   "file": "m1-11_1s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Проверить контейнерный ряд — площадка «С»",
+   "evidence": 0,
+   "health": 100,
+   "kills": 2,
+   "deaths": 0,
+   "pos": [
+    -8.3,
+    7.7
+   ],
+   "enemies": 4
+  },
+  {
+   "t": 16.3,
+   "file": "m1-16_3s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Проверить контейнерный ряд — площадка «С»",
+   "evidence": 0,
+   "health": 96,
+   "kills": 3,
+   "deaths": 0,
+   "pos": [
+    -8.2,
+    0.7
+   ],
+   "enemies": 3
+  },
+  {
+   "t": 22.4,
+   "file": "m1-22_4s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Проверить контейнерный ряд — площадка «С»",
+   "evidence": 0,
+   "health": 100,
+   "kills": 4,
+   "deaths": 0,
+   "pos": [
+    -9.3,
+    -2.3
+   ],
+   "enemies": 2
+  },
+  {
+   "t": 28.9,
+   "file": "m1-28_9s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Проверить контейнерный ряд — площадка «С»",
+   "evidence": 0,
+   "health": 100,
+   "kills": 4,
+   "deaths": 0,
+   "pos": [
+    -2,
+    -8.2
+   ],
+   "enemies": 2
+  },
+  {
+   "t": 36.6,
+   "file": "m1-36_6s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Проверить контейнерный ряд — площадка «С»",
+   "evidence": 0,
+   "health": 100,
+   "kills": 5,
+   "deaths": 0,
+   "pos": [
+    3.4,
+    -4
+   ],
+   "enemies": 1
+  },
+  {
+   "t": 43.6,
+   "file": "m1-43_6s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Проверить контейнерный ряд — площадка «С»",
+   "evidence": 0,
+   "health": 100,
+   "kills": 5,
+   "deaths": 0,
+   "pos": [
+    5.2,
+    -6.2
+   ],
+   "enemies": 1
+  },
+  {
+   "t": 51.4,
+   "file": "m1-51_4s.png",
+   "state": "play",
+   "obj": 2,
+   "objText": "Изъять манифест из портовой конторы",
+   "evidence": 0,
+   "health": 100,
+   "kills": 6,
+   "deaths": 0,
+   "pos": [
+    -2.6,
+    -2.8
+   ],
+   "enemies": 3
+  },
+  {
+   "t": 57.8,
+   "file": "m1-57_8s.png",
+   "state": "play",
+   "obj": 2,
+   "objText": "Изъять манифест из портовой конторы",
+   "evidence": 0,
+   "health": 97,
+   "kills": 7,
+   "deaths": 0,
+   "pos": [
+    -10.3,
+    10.8
+   ],
+   "enemies": 2
+  },
+  {
+   "t": 63.8,
+   "file": "m1-63_8s.png",
+   "state": "play",
+   "obj": 2,
+   "objText": "Изъять манифест из портовой конторы",
+   "evidence": 0,
+   "health": 45,
+   "kills": 8,
+   "deaths": 0,
+   "pos": [
+    -21.2,
+    22.5
+   ],
+   "enemies": 1
+  },
+  {
+   "t": 69.9,
+   "file": "m1-69_9s.png",
+   "state": "play",
+   "obj": 2,
+   "objText": "Изъять манифест из портовой конторы",
+   "evidence": 1,
+   "health": 45,
+   "kills": 9,
+   "deaths": 0,
+   "pos": [
+    -18.5,
+    20.1
+   ],
+   "enemies": 0
+  }
+ ],
+ "errors": []
+}

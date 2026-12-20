@@ -1,0 +1,15 @@
+import { launch } from './browser.mjs';
+const W = Number(process.env.W || 1280), H = Number(process.env.H || 720);
+const Q = process.env.Q || 'med';
+const SH = process.env.SHADOWS ?? '1';
+const { browser, context } = await launch({ width: W, height: H });
+const page = await context.newPage();
+await page.goto(`http://127.0.0.1:4173/?quickstart=1&mission=1&auto=1&quality=${Q}&shadows=${SH}`, { waitUntil: 'domcontentloaded' });
+await page.waitForFunction(() => window.__northvale?.state === 'play', null, { timeout: 120000 });
+await page.waitForTimeout(1000);
+const a = await page.evaluate(() => ({ t: window.__northvale.time, w: performance.now(), f: window.__northvale.frameCount || 0 }));
+await page.waitForTimeout(6000);
+const b = await page.evaluate(() => ({ t: window.__northvale.time, w: performance.now(), f: window.__northvale.frameCount || 0, fps: window.__northvale.fpsSmooth, tris: window.__northvale.renderer.info.render.triangles, calls: window.__northvale.renderer.info.render.calls }));
+const gameDt = b.t - a.t, wallDt = (b.w - a.w) / 1000;
+console.log(JSON.stringify({ W, H, Q, SH, realFps: +((b.f - a.f) / ((b.w - a.w) / 1000)).toFixed(2), fps: +b.fps.toFixed(1), realtimeRatio: +(gameDt / wallDt).toFixed(2), gameDt: +gameDt.toFixed(2), wallDt: +wallDt.toFixed(2), tris: b.tris, calls: b.calls }));
+await browser.close();

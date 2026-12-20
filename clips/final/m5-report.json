@@ -1,0 +1,201 @@
+{
+ "mission": 5,
+ "seconds": 30,
+ "mime": "video/webm;codecs=vp9",
+ "bytes": 832214,
+ "marks": [
+  {
+   "t": 2.5,
+   "file": "m5-2_5s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Пройти через парк резервуаров",
+   "evidence": 0,
+   "health": 100,
+   "kills": 5,
+   "deaths": 0,
+   "pos": [
+    3.4,
+    33.3
+   ],
+   "enemies": 5
+  },
+  {
+   "t": 9.5,
+   "file": "m5-9_5s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Пройти через парк резервуаров",
+   "evidence": 0,
+   "health": 100,
+   "kills": 5,
+   "deaths": 0,
+   "pos": [
+    13.9,
+    24.8
+   ],
+   "enemies": 5
+  },
+  {
+   "t": 15.3,
+   "file": "m5-15_3s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Пройти через парк резервуаров",
+   "evidence": 0,
+   "health": 100,
+   "kills": 5,
+   "deaths": 0,
+   "pos": [
+    29.5,
+    14.2
+   ],
+   "enemies": 5
+  },
+  {
+   "t": 21.2,
+   "file": "m5-21_2s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Пройти через парк резервуаров",
+   "evidence": 0,
+   "health": 100,
+   "kills": 6,
+   "deaths": 0,
+   "pos": [
+    32.9,
+    18.1
+   ],
+   "enemies": 4
+  },
+  {
+   "t": 25.3,
+   "file": "m5-25_3s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Пройти через парк резервуаров",
+   "evidence": 0,
+   "health": 97,
+   "kills": 7,
+   "deaths": 0,
+   "pos": [
+    29.2,
+    14.8
+   ],
+   "enemies": 3
+  },
+  {
+   "t": 30.1,
+   "file": "m5-30_1s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Пройти через парк резервуаров",
+   "evidence": 0,
+   "health": 97,
+   "kills": 7,
+   "deaths": 0,
+   "pos": [
+    31.9,
+    18.1
+   ],
+   "enemies": 3
+  },
+  {
+   "t": 34.5,
+   "file": "m5-34_5s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Пройти через парк резервуаров",
+   "evidence": 0,
+   "health": 70,
+   "kills": 8,
+   "deaths": 0,
+   "pos": [
+    35.5,
+    10.8
+   ],
+   "enemies": 2
+  },
+  {
+   "t": 39.5,
+   "file": "m5-39_5s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Пройти через парк резервуаров",
+   "evidence": 0,
+   "health": 53,
+   "kills": 10,
+   "deaths": 0,
+   "pos": [
+    27.9,
+    5
+   ],
+   "enemies": 0
+  },
+  {
+   "t": 44.3,
+   "file": "m5-44_3s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Пройти через парк резервуаров",
+   "evidence": 0,
+   "health": 61,
+   "kills": 10,
+   "deaths": 0,
+   "pos": [
+    27.7,
+    4.2
+   ],
+   "enemies": 0
+  },
+  {
+   "t": 48.6,
+   "file": "m5-48_6s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Пройти через парк резервуаров",
+   "evidence": 0,
+   "health": 100,
+   "kills": 10,
+   "deaths": 0,
+   "pos": [
+    25.7,
+    6.1
+   ],
+   "enemies": 0
+  },
+  {
+   "t": 53.6,
+   "file": "m5-53_6s.png",
+   "state": "play",
+   "obj": 2,
+   "objText": "Зачистить сборочный цех",
+   "evidence": 0,
+   "health": 100,
+   "kills": 10,
+   "deaths": 0,
+   "pos": [
+    5.2,
+    -4.2
+   ],
+   "enemies": 6
+  },
+  {
+   "t": 58.5,
+   "file": "m5-58_5s.png",
+   "state": "play",
+   "obj": 2,
+   "objText": "Зачистить сборочный цех",
+   "evidence": 0,
+   "health": 100,
+   "kills": 10,
+   "deaths": 0,
+   "pos": [
+    2.6,
+    -6.9
+   ],
+   "enemies": 6
+  }
+ ],
+ "errors": []
+}

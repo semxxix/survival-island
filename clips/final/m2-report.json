@@ -1,0 +1,201 @@
+{
+ "mission": 2,
+ "seconds": 30,
+ "mime": "video/webm;codecs=vp9",
+ "bytes": 736862,
+ "marks": [
+  {
+   "t": 2.5,
+   "file": "m2-2_5s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Войти в деревню у перевала",
+   "evidence": 0,
+   "health": 100,
+   "kills": 0,
+   "deaths": 0,
+   "pos": [
+    8.3,
+    27
+   ],
+   "enemies": 8
+  },
+  {
+   "t": 11.7,
+   "file": "m2-11_7s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Войти в деревню у перевала",
+   "evidence": 0,
+   "health": 100,
+   "kills": 0,
+   "deaths": 0,
+   "pos": [
+    21.5,
+    26.9
+   ],
+   "enemies": 8
+  },
+  {
+   "t": 19.2,
+   "file": "m2-19_2s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Войти в деревню у перевала",
+   "evidence": 0,
+   "health": 95,
+   "kills": 1,
+   "deaths": 0,
+   "pos": [
+    17.9,
+    24.8
+   ],
+   "enemies": 7
+  },
+  {
+   "t": 24.3,
+   "file": "m2-24_3s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Войти в деревню у перевала",
+   "evidence": 0,
+   "health": 91,
+   "kills": 2,
+   "deaths": 0,
+   "pos": [
+    10.4,
+    16.8
+   ],
+   "enemies": 6
+  },
+  {
+   "t": 31.6,
+   "file": "m2-31_6s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Войти в деревню у перевала",
+   "evidence": 0,
+   "health": 100,
+   "kills": 4,
+   "deaths": 0,
+   "pos": [
+    14.4,
+    17.2
+   ],
+   "enemies": 4
+  },
+  {
+   "t": 39,
+   "file": "m2-39s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Войти в деревню у перевала",
+   "evidence": 0,
+   "health": 100,
+   "kills": 5,
+   "deaths": 0,
+   "pos": [
+    15.4,
+    17.3
+   ],
+   "enemies": 3
+  },
+  {
+   "t": 46.5,
+   "file": "m2-46_5s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Войти в деревню у перевала",
+   "evidence": 0,
+   "health": 100,
+   "kills": 5,
+   "deaths": 0,
+   "pos": [
+    17.7,
+    11.5
+   ],
+   "enemies": 3
+  },
+  {
+   "t": 54,
+   "file": "m2-54s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Войти в деревню у перевала",
+   "evidence": 0,
+   "health": 82,
+   "kills": 6,
+   "deaths": 0,
+   "pos": [
+    17.3,
+    14
+   ],
+   "enemies": 2
+  },
+  {
+   "t": 61.2,
+   "file": "m2-61_2s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Войти в деревню у перевала",
+   "evidence": 0,
+   "health": 82,
+   "kills": 7,
+   "deaths": 0,
+   "pos": [
+    5.5,
+    16.6
+   ],
+   "enemies": 1
+  },
+  {
+   "t": 68.3,
+   "file": "m2-68_3s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Войти в деревню у перевала",
+   "evidence": 0,
+   "health": 100,
+   "kills": 7,
+   "deaths": 0,
+   "pos": [
+    0.6,
+    6.1
+   ],
+   "enemies": 1
+  },
+  {
+   "t": 75.9,
+   "file": "m2-75_9s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Войти в деревню у перевала",
+   "evidence": 0,
+   "health": 100,
+   "kills": 7,
+   "deaths": 0,
+   "pos": [
+    -2.4,
+    12.2
+   ],
+   "enemies": 1
+  },
+  {
+   "t": 82.5,
+   "file": "m2-82_5s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Войти в деревню у перевала",
+   "evidence": 0,
+   "health": 100,
+   "kills": 7,
+   "deaths": 0,
+   "pos": [
+    0.6,
+    15.3
+   ],
+   "enemies": 1
+  }
+ ],
+ "errors": []
+}

@@ -1,0 +1,12 @@
+{
+  "name": "northvale",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "НОРД-ВЕЙЛ — браузерный тактический FPS на Three.js",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "record": "node tools/record.mjs"
+  },
+  "dependencies": { "three": "0.170.0" }
+}

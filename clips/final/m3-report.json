@@ -1,0 +1,201 @@
+{
+ "mission": 3,
+ "seconds": 30,
+ "mime": "video/webm;codecs=vp9",
+ "bytes": 629880,
+ "marks": [
+  {
+   "t": 2.5,
+   "file": "m3-2_5s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Пересечь площадь",
+   "evidence": 0,
+   "health": 100,
+   "kills": 0,
+   "deaths": 0,
+   "pos": [
+    4.5,
+    24.1
+   ],
+   "enemies": 7
+  },
+  {
+   "t": 15.1,
+   "file": "m3-15_1s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Пересечь площадь",
+   "evidence": 0,
+   "health": 100,
+   "kills": 1,
+   "deaths": 0,
+   "pos": [
+    5.5,
+    23.7
+   ],
+   "enemies": 6
+  },
+  {
+   "t": 27.3,
+   "file": "m3-27_3s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Пересечь площадь",
+   "evidence": 0,
+   "health": 100,
+   "kills": 3,
+   "deaths": 0,
+   "pos": [
+    -9.8,
+    23.7
+   ],
+   "enemies": 4
+  },
+  {
+   "t": 34.3,
+   "file": "m3-34_3s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Пересечь площадь",
+   "evidence": 0,
+   "health": 100,
+   "kills": 6,
+   "deaths": 0,
+   "pos": [
+    -3.9,
+    12.9
+   ],
+   "enemies": 1
+  },
+  {
+   "t": 41.9,
+   "file": "m3-41_9s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Пересечь площадь",
+   "evidence": 0,
+   "health": 100,
+   "kills": 6,
+   "deaths": 0,
+   "pos": [
+    -5.1,
+    7.1
+   ],
+   "enemies": 1
+  },
+  {
+   "t": 50.9,
+   "file": "m3-50_9s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Пересечь площадь",
+   "evidence": 0,
+   "health": 100,
+   "kills": 6,
+   "deaths": 0,
+   "pos": [
+    -5,
+    9
+   ],
+   "enemies": 1
+  },
+  {
+   "t": 57.2,
+   "file": "m3-57_2s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Пересечь площадь",
+   "evidence": 0,
+   "health": 100,
+   "kills": 6,
+   "deaths": 0,
+   "pos": [
+    -0.2,
+    12.3
+   ],
+   "enemies": 1
+  },
+  {
+   "t": 65.9,
+   "file": "m3-65_9s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Пересечь площадь",
+   "evidence": 0,
+   "health": 100,
+   "kills": 6,
+   "deaths": 0,
+   "pos": [
+    1,
+    13.1
+   ],
+   "enemies": 1
+  },
+  {
+   "t": 73,
+   "file": "m3-73s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Пересечь площадь",
+   "evidence": 0,
+   "health": 100,
+   "kills": 6,
+   "deaths": 0,
+   "pos": [
+    0.2,
+    15.5
+   ],
+   "enemies": 1
+  },
+  {
+   "t": 78.9,
+   "file": "m3-78_9s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Пересечь площадь",
+   "evidence": 0,
+   "health": 100,
+   "kills": 6,
+   "deaths": 0,
+   "pos": [
+    9.7,
+    15.5
+   ],
+   "enemies": 1
+  },
+  {
+   "t": 88.1,
+   "file": "m3-88_1s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Войти в дом с архивом",
+   "evidence": 0,
+   "health": 100,
+   "kills": 6,
+   "deaths": 0,
+   "pos": [
+    -2.3,
+    11.6
+   ],
+   "enemies": 6
+  },
+  {
+   "t": 95.5,
+   "file": "m3-95_5s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Войти в дом с архивом",
+   "evidence": 0,
+   "health": 100,
+   "kills": 6,
+   "deaths": 0,
+   "pos": [
+    9.4,
+    4.6
+   ],
+   "enemies": 6
+  }
+ ],
+ "errors": []
+}

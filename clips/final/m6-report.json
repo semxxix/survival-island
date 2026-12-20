@@ -1,0 +1,200 @@
+{
+ "mission": 6,
+ "seconds": 30,
+ "mime": "video/webm;codecs=vp9",
+ "bytes": 1067186,
+ "marks": [
+  {
+   "t": 2.5,
+   "file": "m6-2_5s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Зачистить казармы",
+   "evidence": 0,
+   "health": 91,
+   "kills": 6,
+   "deaths": 0,
+   "pos": [
+    -3.6,
+    40.9
+   ],
+   "enemies": 5
+  },
+  {
+   "t": 6.8,
+   "file": "m6-6_8s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Зачистить казармы",
+   "evidence": 0,
+   "health": 100,
+   "kills": 8,
+   "deaths": 0,
+   "pos": [
+    2.5,
+    27.5
+   ],
+   "enemies": 3
+  },
+  {
+   "t": 11.2,
+   "file": "m6-11_2s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Зачистить казармы",
+   "evidence": 0,
+   "health": 100,
+   "kills": 10,
+   "deaths": 0,
+   "pos": [
+    11.2,
+    13.1
+   ],
+   "enemies": 1
+  },
+  {
+   "t": 15.7,
+   "file": "m6-15_7s.png",
+   "state": "play",
+   "obj": 2,
+   "objText": "Удерживать казармы — расчистить путь к КП",
+   "evidence": 0,
+   "health": 100,
+   "kills": 10,
+   "deaths": 0,
+   "pos": [
+    13.5,
+    10.2
+   ],
+   "enemies": 7
+  },
+  {
+   "t": 20.1,
+   "file": "m6-20_1s.png",
+   "state": "play",
+   "obj": 2,
+   "objText": "Удерживать казармы — расчистить путь к КП",
+   "evidence": 0,
+   "health": 66,
+   "kills": 12,
+   "deaths": 0,
+   "pos": [
+    13.8,
+    10.6
+   ]
+  },
+  {
+   "t": 25,
+   "file": "m6-25s.png",
+   "state": "play",
+   "obj": 2,
+   "objText": "Удерживать казармы — расчистить путь к КП",
+   "evidence": 0,
+   "health": 51,
+   "kills": 16,
+   "deaths": 0,
+   "pos": [
+    12.9,
+    10
+   ],
+   "enemies": 1
+  },
+  {
+   "t": 29.6,
+   "file": "m6-29_6s.png",
+   "state": "play",
+   "obj": 2,
+   "objText": "Удерживать казармы — расчистить путь к КП",
+   "evidence": 0,
+   "health": 51,
+   "kills": 17,
+   "deaths": 0,
+   "pos": [
+    17.3,
+    9
+   ],
+   "enemies": 0
+  },
+  {
+   "t": 34.8,
+   "file": "m6-34_8s.png",
+   "state": "play",
+   "obj": 2,
+   "objText": "Удерживать казармы — расчистить путь к КП",
+   "evidence": 0,
+   "health": 93,
+   "kills": 17,
+   "deaths": 0,
+   "pos": [
+    15.9,
+    7.9
+   ],
+   "enemies": 0
+  },
+  {
+   "t": 39.5,
+   "file": "m6-39_5s.png",
+   "state": "play",
+   "obj": 2,
+   "objText": "Удерживать казармы — расчистить путь к КП",
+   "evidence": 0,
+   "health": 100,
+   "kills": 17,
+   "deaths": 0,
+   "pos": [
+    15.6,
+    9.4
+   ],
+   "enemies": 0
+  },
+  {
+   "t": 45.1,
+   "file": "m6-45_1s.png",
+   "state": "play",
+   "obj": 2,
+   "objText": "Удерживать казармы — расчистить путь к КП",
+   "evidence": 0,
+   "health": 100,
+   "kills": 17,
+   "deaths": 0,
+   "pos": [
+    21.7,
+    7.9
+   ],
+   "enemies": 0
+  },
+  {
+   "t": 49.1,
+   "file": "m6-49_1s.png",
+   "state": "play",
+   "obj": 2,
+   "objText": "Удерживать казармы — расчистить путь к КП",
+   "evidence": 0,
+   "health": 100,
+   "kills": 17,
+   "deaths": 0,
+   "pos": [
+    17.4,
+    9.8
+   ],
+   "enemies": 0
+  },
+  {
+   "t": 53.7,
+   "file": "m6-53_7s.png",
+   "state": "play",
+   "obj": 2,
+   "objText": "Удерживать казармы — расчистить путь к КП",
+   "evidence": 0,
+   "health": 100,
+   "kills": 17,
+   "deaths": 0,
+   "pos": [
+    17.1,
+    9.3
+   ],
+   "enemies": 0
+  }
+ ],
+ "errors": []
+}

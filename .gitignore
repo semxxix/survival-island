@@ -1,0 +1,7 @@
+node_modules/
+refs/*.mp4
+
+# verification artifacts: keep the final clips + review stills, drop the rest
+clips/*
+!clips/final/
+clips/final/frames/

@@ -1,0 +1,200 @@
+{
+ "mission": 4,
+ "seconds": 30,
+ "mime": "video/webm;codecs=vp9",
+ "bytes": 648080,
+ "marks": [
+  {
+   "t": 2.5,
+   "file": "m4-2_5s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Пройти КПП бункера",
+   "evidence": 0,
+   "health": 100,
+   "kills": 1,
+   "deaths": 0,
+   "pos": [
+    8.5,
+    20.2
+   ],
+   "enemies": 3
+  },
+  {
+   "t": 9.4,
+   "file": "m4-9_4s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Пройти КПП бункера",
+   "evidence": 0,
+   "health": 100,
+   "kills": 1,
+   "deaths": 0,
+   "pos": [
+    7.9,
+    27.1
+   ],
+   "enemies": 3
+  },
+  {
+   "t": 15.6,
+   "file": "m4-15_6s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Пройти КПП бункера",
+   "evidence": 0,
+   "health": 72,
+   "kills": 2,
+   "deaths": 0,
+   "pos": [
+    2.7,
+    22.3
+   ]
+  },
+  {
+   "t": 24.7,
+   "file": "m4-24_7s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Пройти КПП бункера",
+   "evidence": 0,
+   "health": 56,
+   "kills": 3,
+   "deaths": 0,
+   "pos": [
+    -1.7,
+    20.1
+   ],
+   "enemies": 1
+  },
+  {
+   "t": 33.5,
+   "file": "m4-33_5s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Пройти КПП бункера",
+   "evidence": 0,
+   "health": 61,
+   "kills": 3,
+   "deaths": 0,
+   "pos": [
+    -1.7,
+    16.4
+   ],
+   "enemies": 1
+  },
+  {
+   "t": 41.1,
+   "file": "m4-41_1s.png",
+   "state": "play",
+   "obj": 0,
+   "objText": "Пройти КПП бункера",
+   "evidence": 0,
+   "health": 100,
+   "kills": 3,
+   "deaths": 0,
+   "pos": [
+    0.3,
+    10.7
+   ],
+   "enemies": 1
+  },
+  {
+   "t": 49.7,
+   "file": "m4-49_7s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Скопировать записи в комнате связи",
+   "evidence": 0,
+   "health": 100,
+   "kills": 3,
+   "deaths": 0,
+   "pos": [
+    1.3,
+    11.5
+   ],
+   "enemies": 6
+  },
+  {
+   "t": 58.2,
+   "file": "m4-58_2s.png",
+   "state": "play",
+   "obj": 1,
+   "objText": "Скопировать записи в комнате связи",
+   "evidence": 0,
+   "health": 100,
+   "kills": 6,
+   "deaths": 0,
+   "pos": [
+    10.4,
+    6.5
+   ],
+   "enemies": 3
+  },
+  {
+   "t": 64.8,
+   "file": "m4-64_8s.png",
+   "state": "play",
+   "obj": 2,
+   "objText": "Удерживать комнату связи — идёт копирование",
+   "evidence": 1,
+   "health": 100,
+   "kills": 6,
+   "deaths": 0,
+   "pos": [
+    20.3,
+    7.7
+   ],
+   "enemies": 9
+  },
+  {
+   "t": 72.2,
+   "file": "m4-72_2s.png",
+   "state": "play",
+   "obj": 2,
+   "objText": "Удерживать комнату связи — идёт копирование",
+   "evidence": 1,
+   "health": 100,
+   "kills": 6,
+   "deaths": 0,
+   "pos": [
+    18.6,
+    11.4
+   ],
+   "enemies": 9
+  },
+  {
+   "t": 78.9,
+   "file": "m4-78_9s.png",
+   "state": "play",
+   "obj": 2,
+   "objText": "Удерживать комнату связи — идёт копирование",
+   "evidence": 1,
+   "health": 100,
+   "kills": 6,
+   "deaths": 0,
+   "pos": [
+    25.1,
+    11.5
+   ],
+   "enemies": 9
+  },
+  {
+   "t": 84.7,
+   "file": "m4-84_7s.png",
+   "state": "play",
+   "obj": 2,
+   "objText": "Удерживать комнату связи — идёт копирование",
+   "evidence": 1,
+   "health": 100,
+   "kills": 6,
+   "deaths": 0,
+   "pos": [
+    28.4,
+    4.6
+   ],
+   "enemies": 9
+  }
+ ],
+ "errors": []
+}
